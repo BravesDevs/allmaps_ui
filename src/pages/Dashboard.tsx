@@ -11,7 +11,7 @@ import AccountCircle from '@mui/icons-material/AccountCircle';
 import MenuIcon from '@mui/icons-material/Menu';
 import SaveIcon from '@mui/icons-material/Save';
 import AutoAwesomeIcon from '@mui/icons-material/AutoAwesome';
-import { useNavigate, useLocation } from 'react-router-dom';
+import {  useLocation } from 'react-router-dom';
 
 export const Dashboard = () => {
     const [user, setUser] = useState<any>(null);
@@ -27,7 +27,6 @@ export const Dashboard = () => {
     const [sidebarOpen, setSidebarOpen] = useState(false);
 
     const location = useLocation();
-    const navigate = useNavigate();
 
     useEffect(() => {
         const storedUser = localStorage.getItem('user');

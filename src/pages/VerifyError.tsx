@@ -1,4 +1,3 @@
-import React from 'react';
 import { Box, Typography, Button, Container } from '@mui/material';
 import { motion } from 'framer-motion';
 import { ErrorOutline, Home } from '@mui/icons-material';

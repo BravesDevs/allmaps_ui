@@ -1,7 +1,6 @@
-import React from 'react';
 import { Box, Typography, Button, Container } from '@mui/material';
 import { motion } from 'framer-motion';
-import { Check, ArrowForward, Login, Map } from '@mui/icons-material';
+import { Check, Login, Map } from '@mui/icons-material';
 import { useNavigate } from 'react-router-dom';
 
 export const VerifySuccess = () => {
